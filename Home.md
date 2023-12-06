@@ -15,6 +15,6 @@ The recipes you'll find in our Wiki are designed to help you do just that. They 
 If you still have questions after going through our official cookbook, try some of these user-submitted recipes:
 - [[User Submitted Recipes]]
 
-Still have questions? Create an [Issue](https://github.com/jacobslusser/ScintillaNET/issues) and use the `Question` label.
+Still have questions? Create an [Issue](https://github.com/desjarlais/Scintilla.NET/issues).
 
 Happy coding!
