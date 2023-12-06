@@ -16,5 +16,3 @@ If you still have questions after going through our official cookbook, try some 
 - [[User Submitted Recipes]]
 
 Still have questions? Create an [Issue](https://github.com/desjarlais/Scintilla.NET/issues).
-
-Happy coding!
