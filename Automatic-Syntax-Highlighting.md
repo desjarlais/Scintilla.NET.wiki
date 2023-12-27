@@ -6,10 +6,10 @@ Far and away the most popular use for Scintilla is to display and edit source co
 
 A language processor is referred to as a 'lexer' in Scintilla. Without going too much into parser theory, it's important to know that a lexer performs [lexical analysis](http://en.wikipedia.org/wiki/Lexical_analysis) of a language, not [syntatic analysis (parsing)](http://en.wikipedia.org/wiki/Parsing). In short, this means that the language support provided by Scintilla is enough to break the text into tokens and provide syntax highlighting, but not interpret what those tokens mean or whether they form an actual program. The distinction is important because developers using Scintilla often want to know how they can highlight incorrect code. Scintilla doesn't do that. If you want more than basic syntax highlighting, you'll need to couple Scintilla with a parser or even a background compiler.
 
-To inform Scintilla what the current language is you must set the `Lexer` property to the appropriate enum value. In some cases multiple languages share the same `Lexer` enumeration value because these language share the same lexical grammar. For example, the `Cpp` lexer not only provides language support for C++, but all for C, C#, Java, JavaScript and others--because they are lexically similar. In our example we want to do C# syntax highlighting so we'll use the `Cpp` lexer.
+To inform Scintilla what the current language is you must set the `LexerName` property to the appropriate string value. In some cases multiple languages share the same `LexerName` value because these language share the same lexical grammar. For example, the `Cpp` lexer not only provides language support for C++, but all for C, C#, Java, JavaScript and others--because they are lexically similar. In our example we want to do C# syntax highlighting so we'll use the `Cpp` lexer.
 
 ```cs
-scintilla.Lexer = Lexer.Cpp;
+scintilla.LexerName = "cpp";
 ```
 
 ## <a name="defining-styles"></a>Defining Styles
