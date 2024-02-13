@@ -7,7 +7,7 @@ The two key APIs for doing syntax highlighting in Scintilla are the `StartStylin
 For example, the following snippet will color the first 5 characters of the document in style `1` (red) and the subsequent 2 characters in style `2` (blue):
 
 ```cs
-scintilla.Lexer = Lexer.Null;
+scintilla.LexerName = string.Empty;
 
 scintilla.Styles[1].ForeColor = Color.Red;
 scintilla.Styles[2].ForeColor = Color.Blue;
