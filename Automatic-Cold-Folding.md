@@ -2,7 +2,7 @@ Most of the lexers included with Scintilla also support code folding (sometimes 
 
 ```cs
 // Set the lexer
-scintilla.Lexer = Lexer.Cpp;
+scintilla.LexerName = "cpp";
 
 // Instruct the lexer to calculate folding
 scintilla.SetProperty("fold", "1");
