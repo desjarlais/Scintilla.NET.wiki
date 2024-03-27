@@ -1,6 +1,6 @@
-Welcome to the ScintillaNET Wiki.
+# Welcome to the ScintillaNET Wiki.
 
-Scintilla has been in continuous development since 1999. Crazy right? As a result it has a *huge* API and getting familiar with it can take some time. Take it for a spin. You'll find a lot of the API accessible from the Visual Studio designer, but an even larger portion of it which must be accessed programmatically. 
+Scintilla has been in continuous development since 1999. As a result it has a *huge* API and getting familiar with it can take some time. Take it for a spin. You'll find a lot of the API accessible from the Visual Studio designer, but an even larger portion of it which must be accessed programmatically. 
 
 It serves as the code editor for many popular text editors and IDE's. Don't assume, however, that you're going to get an IDE for free when you use ScintillaNET. With it you can build one, but you'll need to couple its magic with some of your own.
 
